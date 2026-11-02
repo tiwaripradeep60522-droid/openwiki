@@ -1,6 +1,8 @@
 {
-  "updatedAt": "2026-06-30T21:20:03.130Z",
+  "updatedAt": "2026-11-01T08:10:41.888Z",
   "command": "update",
-  "gitHead": "c344dca36e974e67aaa1476474b4b4d43aa6ba7c",
-  "model": "accounts/fireworks/models/glm-5p2"
+  "gitHead": "7bb583d664f2d1c2484fa44b9d591f6103ca8166",
+  "model": "z-ai/glm-5.2",
+  "status": "complete",
+  "language": "en"
 }
